@@ -1,0 +1,6 @@
+Streamlit
+
+Huggingface_hub
+python-dotenv
+groq
+requests
